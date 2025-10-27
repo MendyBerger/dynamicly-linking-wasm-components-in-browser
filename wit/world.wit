@@ -1,0 +1,14 @@
+package my-namespace:my-package;
+
+interface my-interface {
+    foo: func() -> u32;
+}
+
+world host-world {
+    export my-interface;
+}
+
+world guest-world {
+    import my-interface;
+    export start: func() -> u32;
+}
